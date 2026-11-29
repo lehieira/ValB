@@ -1,0 +1,63 @@
+# ================================
+# VALB — Git Ignore Rules
+# ================================
+
+# Rust build artifacts
+target/
+valb-ui/target/
+**/*.rs.bk
+
+# Compiled Windows binaries & debug symbols (distribute via GitHub Releases)
+*.exe
+*.dll
+*.pdb
+*.msi
+
+# Local agent / spec workspaces
+.antigravity/
+.specify/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local backups, logs & temporary files
+backups/
+*.bak
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# Data, database & export files (secret-leak-prevention)
+*.csv
+*.xlsx
+*.xls
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+
+# User uploads & runtime storage
+uploads/
+public/uploads/
+storage/
+media/
+user_data/
+exports/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
